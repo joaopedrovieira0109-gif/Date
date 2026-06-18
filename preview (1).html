@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aceita um Date Comigo?</title>
+<style>
+body{margin:0;background:#141414;color:white;font-family:Arial,sans-serif}
+.hero{height:100vh;display:flex;align-items:center;padding:60px;background:linear-gradient(to right,rgba(0,0,0,.9),rgba(0,0,0,.5));}
+.netflix{color:#E50914;font-size:60px;font-weight:bold}
+h1{font-size:70px;margin:10px 0}
+.btn{background:white;color:black;border:none;padding:15px 30px;border-radius:6px;font-size:20px;cursor:pointer}
+.section{padding:30px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}
+.placeholder{height:320px;border-radius:12px;background:#333;display:flex;align-items:center;justify-content:center}
+.accept{background:#E50914;color:white;border:none;padding:18px 40px;font-size:24px;border-radius:10px;cursor:pointer}
+.final{text-align:center;padding:60px}
+#msg{display:none;color:#ff7ab6;font-size:28px;margin-top:20px}
+</style>
+<script>
+function aceitou(){
+ document.getElementById('msg').style.display='block';
+ setTimeout(()=>{
+   window.open('https://wa.me/5561998756936?text=João,%20eu%20aceito%20o%20date!%20❤️','_blank');
+ },1500);
+}
+</script>
+</head>
+<body>
+
+<div class="hero">
+<div>
+<div class="netflix">NETFLIX</div>
+<h1>ACEITA UM<br>DATE COMIGO?</h1>
+<p>João ❤️ Nicoly | 30 de Junho</p>
+<button class="btn">▶ Assistir</button>
+</div>
+</div>
+
+<div class="section">
+<h2>📖 SINOPSE</h2>
+
+<p>
+Em um mundo cheio de encontros passageiros, João encontrou alguém capaz
+de transformar dias comuns em momentos inesquecíveis.
+</p>
+
+<p>
+Entre sorrisos, conversas e uma vontade cada vez maior de passar tempo juntos,
+nasceu uma história que merece continuar.
+</p>
+
+<p>
+Agora, o próximo episódio está pronto para começar.
+</p>
+
+<p>
+<strong>Nicoly, você aceita ser a protagonista desse date comigo? ❤️</strong>
+</p>
+</div>
+
+<div class="section">
+<h2>Momentos Favoritos</h2>
+<div class="gallery">
+<div class="placeholder">Adicione Foto 1</div>
+<div class="placeholder">Adicione Foto 2</div>
+<div class="placeholder">Adicione Foto 3</div>
+<div class="placeholder">Adicione Foto 4</div>
+</div>
+</div>
+
+<div class="final">
+<h1 style="font-size:50px">Nicoly, aceita sair comigo?</h1>
+<p>Prometo boas risadas, momentos especiais e uma história digna de maratona. ❤️</p>
+<button class="accept" onclick="aceitou()">❤️ ACEITO!</button>
+<div id="msg">Você desbloqueou a próxima temporada! ❤️</div>
+</div>
+
+</body>
+</html>
